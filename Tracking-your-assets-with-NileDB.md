@@ -136,6 +136,21 @@ This is the APK (Android Package) link:
 
 Install app-debug.apk into your Android device.
 
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/install-apk.png|alt=Install NileDB Tracker Android App]]
+
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/apk-installed.png|alt=Install NileDB Tracker Android App]]
+
 10. Configure NileDB Tracker to send locations to your NileDB server:
 
+The first time you open the app, you must allow the app to access your location.
 
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/allow-location.png|alt=Allow location access]]
+
+Then, you can configure the parameters:
+
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/configuration.png|alt=Configuration]]
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/config-parameters.png|alt=Configuration]]
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/config-communications.png|alt=Configuration]]
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/config-service.png|alt=Configuration]]
+
+Thank you very much! ;-)
