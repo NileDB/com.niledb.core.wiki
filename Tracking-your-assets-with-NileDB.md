@@ -121,6 +121,11 @@ mutation {
 
 7. Enable Unknown Sources to install NileDB Tracker from GitHub:
 
-Enable Unknown sources in your Android device under Settings | Security:
+Enable Unknown sources in your Android device under Settings | Security in order to allow installation of apps from other sources:
+
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/unknown-sources.png|alt=Create Carrier Agent]]
+
+Browse to https://github.com/NileDB/com.niledb.tracker.android/releases and download app-debug.apk into your Android device.
+
+[[https://github.com/NileDB/com.niledb.tracker.android/releases/download/0.1.1/app-debug.apk]]
 
