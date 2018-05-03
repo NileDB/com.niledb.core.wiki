@@ -197,9 +197,6 @@ Finally, you can check that the tracker app is sending locations with the follow
 
 Now, you can integrate this locations with your Web Application..... or you can copy and paste into Google Maps....
 
-
-
-
-
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/maps.png|alt=Google Maps]]
 
 Thank you very much! ;-)
