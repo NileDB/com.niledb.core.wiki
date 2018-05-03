@@ -77,9 +77,15 @@ niledb=# CREATE TABLE "CarrierAgentLocation" (
 	"location" point
 );
 
-niledb=# CREATE UNIQUE INDEX ON "CarrierAgentLocation"("carrierAgent", "timestamp");
+niledb=# CREATE UNIQUE INDEX ON "CarrierAgentLocation"
+	("carrierAgent", "timestamp");
 
-niledb=# ALTER TABLE "CarrierAgentLocation" ADD CONSTRAINT "carrierAgent" FOREIGN KEY ("carrierAgent") REFERENCES "CarrierAgent"("id");
+niledb=# ALTER TABLE "CarrierAgentLocation" ADD CONSTRAINT "carrierAgent" 
+	FOREIGN KEY ("carrierAgent") REFERENCES "CarrierAgent"("id");
 ```
+
+5. Re-generate GraphQL services:
+
+Now, with our database schema created, we can re-generate the GraphQL services. Go to http://localhost in your browser:
 
 
