@@ -87,5 +87,6 @@ niledb=# ALTER TABLE "CarrierAgentLocation" ADD CONSTRAINT "carrierAgent"
 5. Re-generate GraphQL services:
 
 Now, with our database schema created, we can re-generate the GraphQL services. Go to http://localhost in your browser:
+![Reload GraphQL Schema](https://raw.githubusercontent.com/NileDB/com.niledb.core/master/wiki/images/reload-graphql-schema.png)
 
-
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/reload-graphql-schema.png|alt=octocat]]
