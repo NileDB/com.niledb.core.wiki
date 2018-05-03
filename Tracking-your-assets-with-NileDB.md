@@ -1,4 +1,4 @@
-As you can imagine, NileDB can be applied to a wide variety of different use cases. GraphQL services automatically generated on top of PostgreSQL is a very powerful pattern.
+As you can imagine, NileDB (https://niledb.com) can be applied to a wide variety of different use cases. GraphQL services automatically generated on top of PostgreSQL is a very powerful pattern.
 
 At the end of this article, you will be able to track your assets using NileDB Tracker App for Android and NileDB Core.
 
