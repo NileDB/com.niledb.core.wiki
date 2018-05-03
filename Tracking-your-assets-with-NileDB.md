@@ -117,6 +117,8 @@ mutation {
 
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/create-agent.png|alt=Create Carrier Agent]]
 
+The command returns the new created Agent identification number. This identification number will be used in the Tracker App later.
+
 ### Install NileDB Tracker App for Android
 
 7. Enable Unknown Sources to install NileDB Tracker from GitHub:
@@ -160,9 +162,44 @@ Let's configure additional parameters first (you can leave default values here):
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/config-parameters.png|alt=Configuration]]
 
 Then, you could adjust communication parameters:
-- 
+- Communication protocol: GraphQL | MQTT
+- GraphQL endpoint: Adjust this URL to your environment. This is the same endpoint you used previously.
+- MQTT endpoint: If you have selected GraphQL, this endpoint is not used.
+- Minimum distance: This is the minimum distance the agent has to move in order to send a new location to the server.
+- Minimum time interval: This is the minimum time interval has to elapse to send a new location to the server.
 
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/config-communications.png|alt=Configuration]]
+
+Now, you can activate the service:
+- Agent identification: The identification of the agent we created earlier.
+- Service Activated: Be sure to activate the service in order to send locations to the server.
+
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/config-service.png|alt=Configuration]]
+
+Finally, you can check that the tracker app is sending locations with the following GraphQL query:
+
+```
+{
+  CarrierAgentList {
+    id
+    firstName
+    lastName
+    
+    locations: CarrierAgentLocationListViaCarrierAgent {
+      timestamp
+      location
+    }
+  }
+}
+```
+
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/locations.png|alt=Locations]]
+
+Now, you can integrate this locations with your Web Application..... or you can copy and paste into Google Maps....
+
+
+
+
+
 
 Thank you very much! ;-)
