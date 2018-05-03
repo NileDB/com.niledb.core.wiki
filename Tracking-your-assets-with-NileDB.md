@@ -134,10 +134,9 @@ This is the APK (Android Package) link:
 
 9. Install APK:
 
-Install app-debug.apk into your Android device.
+Open the downloaded app-debug.apk file and install it into your Android device.
 
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/install-apk.png|alt=Install NileDB Tracker Android App]]
-
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/apk-installed.png|alt=Install NileDB Tracker Android App]]
 
 10. Configure NileDB Tracker to send locations to your NileDB server:
@@ -146,10 +145,23 @@ The first time you open the app, you must allow the app to access your location.
 
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/allow-location.png|alt=Allow location access]]
 
-Then, you can configure the parameters:
+Then, you can configure the different parameters:
 
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/configuration.png|alt=Configuration]]
+
+Let's configure additional parameters first (you can leave default values here):
+- Entity name: CarrierAgentLocation
+- Agent identification parameter name: carrierAgent
+- Location parameter name: location
+- ...
+- Enable debugging (sound): You can enable this parameter if you want to hear a beep each time the app sends a location to the server.
+- Enable debugging (vibrate): You can enable this parameter if you want the device to vibrate each time the app sends a location to the server.
+
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/config-parameters.png|alt=Configuration]]
+
+Then, you could adjust communication parameters:
+- 
+
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/config-communications.png|alt=Configuration]]
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/config-service.png|alt=Configuration]]
 
