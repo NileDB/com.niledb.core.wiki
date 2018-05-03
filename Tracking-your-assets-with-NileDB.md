@@ -86,7 +86,18 @@ niledb=# ALTER TABLE "CarrierAgentLocation" ADD CONSTRAINT "carrierAgent"
 
 5. Re-generate GraphQL services:
 
-Now, with our database schema created, we can re-generate the GraphQL services. Go to http://localhost in your browser:
-![Reload GraphQL Schema](https://raw.githubusercontent.com/NileDB/com.niledb.core/master/wiki/images/reload-graphql-schema.png)
+Now, with our database schema created, we can re-generate the GraphQL services. Go to http://localhost/graphql in your browser and execute the following command:
 
-[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/reload-graphql-schema.png|alt=octocat]]
+```
+mutation {
+  reloadGraphQLSchema
+}
+```
+
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/reload-graphql-schema.png|alt=Reload GraphQL Schema]]
+
+6. Creating an agent:
+
+Let's create an agent to track its locations. Execute the following command:
+
+
