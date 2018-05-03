@@ -55,6 +55,8 @@ services:
 
 This will create two containers, one with PostgreSQL database and the other with NileDB GraphQL server.
 
+### Create Database and re-generate GraphQL Service
+
 4. Create database schema:
 
 Now, you will create a database schema in order to store you assets locations. 
@@ -96,8 +98,22 @@ mutation {
 
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/reload-graphql-schema.png|alt=Reload GraphQL Schema]]
 
-6. Creating an agent:
+6. Create a carrier agent:
 
 Let's create an agent to track its locations. Execute the following command:
 
+```
+mutation {
+  CarrierAgentCreate(
+    entity: {
+      firstName: "Paco"
+      lastName: "Hernández"
+    }
+  ) {
+    id
+  }
+}
+```
+
+[[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/create-agent.png|alt=Create Carrier Agent]]
 
