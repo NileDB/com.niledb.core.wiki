@@ -15,14 +15,14 @@ https://docs.docker.com/compose/install/
 
 Una vez que tienes Docker Compose instalado en tu sistema, vamos a crear una instancia de NileDB Core siguiendo los siguientes pasos:
 
-1. Crea una carpeta:
+1. Crear una carpeta:
 
 ```
 # mkdir tracking-your-assets
 # cd tracking-your-assets
 ```
 
-2. Añade el siguiente contenido al fichero "docker-compose.yml":
+2. Añadir el siguiente contenido al fichero "docker-compose.yml":
 
 ```
 version: "3.1"
