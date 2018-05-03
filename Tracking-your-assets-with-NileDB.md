@@ -125,7 +125,17 @@ Enable Unknown sources in your Android device under Settings | Security in order
 
 [[https://github.com/NileDB/com.niledb.core/blob/master/wiki/images/unknown-sources.png|alt=Create Carrier Agent]]
 
+8. Download APK:
+
 Browse to https://github.com/NileDB/com.niledb.tracker.android/releases and download app-debug.apk into your Android device.
 
+This is the APK (Android Package) link:
 [[https://github.com/NileDB/com.niledb.tracker.android/releases/download/0.1.1/app-debug.apk]]
+
+9. Install APK:
+
+Install app-debug.apk into your Android device.
+
+10. Configure NileDB Tracker to send locations to your NileDB server:
+
 
