@@ -1,5 +1,7 @@
 At the end of this article, you will be able to track your assets using NileDB Tracker App for Android and NileDB Core.
 
+Let's go!
+
 ### Install dependencies
 
 First of all, you should have Docker & Docker Compose installed. If this is not the case, you can follow the instructions in https://docs.docker.com/install/ and https://docs.docker.com/compose/install/ to install both.
@@ -48,6 +50,36 @@ services:
 3. Install NileDB Core:
 
 ```
-# docker-compose up
+# sudo docker-compose up
 ```
+
+This will create two containers, one with PostgreSQL database and the other with NileDB GraphQL server.
+
+4. Create database schema:
+
+Now, you will create a database schema in order to store you assets locations. 
+
+In our example, we will assume that we have a company that has several agents delivering packages. We want to track our agents.
+
+```
+# sudo docker exec -it db psql -U postgres niledb
+
+niledb=# CREATE TABLE "CarrierAgent" (
+	"id" serial PRIMARY KEY,
+	"firstName" text NOT NULL,
+	"lastName" text NOT NULL
+);
+
+niledb=# CREATE TABLE "CarrierAgentLocation" (
+	"id" serial PRIMARY KEY,
+	"carrierAgent" int NOT NULL,
+	"timestamp" timestamp NOT NULL DEFAULT now(),
+	"location" point
+);
+
+niledb=# CREATE UNIQUE INDEX ON "CarrierAgentLocation"("carrierAgent", "timestamp");
+
+niledb=# ALTER TABLE "CarrierAgentLocation" ADD CONSTRAINT "carrierAgent" FOREIGN KEY ("carrierAgent") REFERENCES "CarrierAgent"("id");
+```
+
 
